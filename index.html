@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karya Baja Nusantara — Konstruksi Baja & Fabrikasi Besi Profesional</title>
+    <meta name="description" content="Layanan konstruksi baja, pembuatan kanopi baja & galvalum, pagar minimalis, railing tangga & balkon, serta fabrikasi besi custom dengan perhitungan estimasi transparan.">
+    <meta name="keywords" content="konstruksi baja, fabrikasi besi, pasang kanopi, pagar minimalis, railing tangga, bengkel las, Karya Baja Nusantara">
+    
+    <!-- Google Fonts: Space Grotesk (Display/Architectural) & Plus Jakarta Sans (Clean Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Space Grotesk"', 'sans-serif'],
+                    },
+                    colors: {
+                        charcoal: '#141517',
+                        graphite: '#1E2023',
+                        steel: '#2C3035',
+                        offwhite: '#F5F4F0',
+                        concrete: '#E8E6E1',
+                        industrial: '#5A5E66',
+                        amberbrand: '#EAB308',
+                        amberdark: '#CA8A04',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS untuk grid arsitektural, transisi halus & tipografi presisi -->
+    <style>
+        body {
+            background-color: #F5F4F0;
+            color: #141517;
+            font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+        }
+        
+        /* Pola garis grid halus ala cetak biru / blueprint */
+        .blueprint-grid {
+            background-size: 48px 48px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+        }
+
+        .blueprint-grid-light {
+            background-size: 48px 48px;
+            background-image: 
+                linear-gradient(to right, rgba(20, 21, 23, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(20, 21, 23, 0.04) 1px, transparent 1px);
+        }
+
+        /* Kustomisasi scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #141517;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3F444C;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #EAB308;
+        }
+
+        /* Transisi gambar galeri */
+        .img-zoom {
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .group:hover .img-zoom {
+            transform: scale(1.04);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amberbrand selection:text-charcoal">
+
+    <!-- =====================================================================
+         KONFIGURASI UTAMA BISNIS & HARGA (Dapat diedit di bagian <script> bawah)
+         ===================================================================== -->
+
+    <!-- 1. NAVIGATION BAR -->
+    <header id="navbar" class="sticky top-0 z-50 bg-charcoal/95 backdrop-blur-sm border-b border-white/10 text-white transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo Teks Perusahaan -->
+                <a href="#beranda" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-9 h-9 bg-amberbrand text-charcoal flex items-center justify-center font-display font-bold text-lg tracking-tighter">
+                        KB
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-display font-bold text-base sm:text-lg tracking-wider uppercase leading-none text-white group-hover:text-amberbrand transition-colors">
+                            KARYA BAJA NUSANTARA
+                        </span>
+                        <span class="text-[10px] tracking-[0.2em] uppercase text-gray-400 mt-1">
+                            Konstruksi & Fabrikasi Besi
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium">
+                    <a href="#beranda" class="text-gray-300 hover:text-amberbrand transition-colors">Beranda</a>
+                    <a href="#layanan" class="text-gray-300 hover:text-amberbrand transition-colors">Layanan</a>
+                    <a href="#estimasi" class="text-gray-300 hover:text-amberbrand transition-colors">Estimasi Harga</a>
+                    <a href="#proyek" class="text-gray-300 hover:text-amberbrand transition-colors">Proyek</a>
+                    <a href="#tentang" class="text-gray-300 hover:text-amberbrand transition-colors">Tentang Kami</a>
+                </nav>
+
+                <!-- CTA Button Desktop -->
+                <div class="hidden lg:flex items-center gap-4">
+                    <a href="#konsultasi" class="bg-amberbrand hover:bg-amberdark text-charcoal font-semibold text-sm px-5 py-2.5 transition-colors inline-flex items-center gap-2">
+                        <span>Hubungi Kami</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="square" stroke-linejoin="miter" d="M5 12h14M13 6l6 6-6 6"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobile-menu-btn" type="button" aria-label="Buka Menu" class="lg:hidden p-2.5 text-gray-300 hover:text-white border border-white/15 focus:outline-none">
+                    <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="square" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-graphite border-b border-white/10">
+            <div class="px-4 pt-3 pb-6 space-y-1">
+                <a href="#beranda" class="mobile-link block px-3 py-3 text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberbrand border-b border-white/5">Beranda</a>
+                <a href="#layanan" class="mobile-link block px-3 py-3 text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberbrand border-b border-white/5">Layanan</a>
+                <a href="#estimasi" class="mobile-link block px-3 py-3 text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberbrand border-b border-white/5">Estimasi Harga</a>
+                <a href="#proyek" class="mobile-link block px-3 py-3 text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberbrand border-b border-white/5">Proyek</a>
+                <a href="#tentang" class="mobile-link block px-3 py-3 text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberbrand border-b border-white/5">Tentang Kami</a>
+                <div class="pt-4 px-3">
+                    <a href="#konsultasi" class="mobile-link block w-full text-center bg-amberbrand text-charcoal font-bold py-3.5 text-sm uppercase tracking-wider">
+                        Hubungi Kami
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION (Komposisi Editorial Split + Full-Bleed Architectural Framing) -->
+    <section id="beranda" class="relative bg-charcoal text-white blueprint-grid overflow-hidden border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-16 lg:pt-20 lg:pb-24">
+            <!-- Top Editorial Tagline Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-8 mb-8 border-b border-white/15 text-xs uppercase tracking-[0.18em] text-gray-400">
+                <div class="flex items-center gap-2.5">
+                    <span class="w-2.5 h-2.5 bg-amberbrand inline-block"></span>
+                    <span>Spesialis Struktur Baja & Fabrikasi Logam</span>
+                </div>
+                <div class="hidden sm:block font-mono text-gray-400">
+                    ESTIMASI TERUKUR • FABRIKASI PRESISI • PENGERJAAN CUSTOM
+                </div>
+            </div>
+
+            <!-- Main Editorial Headline & Action Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-12">
+                <div class="lg:col-span-8">
+                    <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl xl:text-[64px] leading-[1.08] tracking-tight text-white">
+                        Solusi Konstruksi Baja untuk Kebutuhan Bangunan Anda.
+                    </h1>
+                </div>
+                <div class="lg:col-span-4 flex flex-col justify-between">
+                    <p class="text-gray-300 text-base sm:text-lg leading-relaxed mb-7">
+                        Kami melayani perencanaan, fabrikasi, hingga pemasangan struktur baja, kanopi, pagar, dan railing besi dengan standar pengerjaan rapi, kuat, dan sesuai spesifikasi bangunan.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-3.5">
+                        <a href="#konsultasi" class="bg-amberbrand hover:bg-amberdark text-charcoal font-bold text-sm px-6 py-4 text-center transition-colors uppercase tracking-wider">
+                            Konsultasi Sekarang
+                        </a>
+                        <a href="#layanan" class="border border-white/25 hover:border-amberbrand hover:text-amberbrand text-white font-semibold text-sm px-6 py-4 text-center transition-colors uppercase tracking-wider">
+                            Lihat Layanan
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wide Architectural Visual Anchor -->
+            <div class="relative border border-white/15 bg-graphite">
+                <div class="aspect-[16/9] sm:aspect-[21/9] w-full overflow-hidden">
+                    <img 
+                        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85" 
+                        alt="Konstruksi struktur baja dan fabrikasi rangka besi"
+                        onerror="this.src='https://placehold.co/1600x700/1E2023/EAB308?text=Konstruksi+Baja+%26+Fabrikasi+Besi'"
+                        class="w-full h-full object-cover object-center brightness-90"
+                    >
+                </div>
+                <!-- Technical Spec Strip Under Hero Image -->
+                <div class="grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-white/10 bg-graphite border-t border-white/10">
+                    <div class="p-4 sm:p-5">
+                        <span class="block text-[11px] uppercase tracking-widest text-gray-400">Ruang Lingkup</span>
+                        <span class="block font-display font-semibold text-sm sm:text-base text-white mt-1">Hunian, Komersial & Gudang</span>
+                    </div>
+                    <div class="p-4 sm:p-5">
+                        <span class="block text-[11px] uppercase tracking-widest text-gray-400">Material Utama</span>
+                        <span class="block font-display font-semibold text-sm sm:text-base text-white mt-1">Baja WF, H-Beam, Hollow & Galvalum</span>
+                    </div>
+                    <div class="p-4 sm:p-5">
+                        <span class="block text-[11px] uppercase tracking-widest text-gray-400">Sistem Kerja</span>
+                        <span class="block font-display font-semibold text-sm sm:text-base text-white mt-1">Survei, Fabrikasi & Instalasi</span>
+                    </div>
+                    <div class="p-4 sm:p-5">
+                        <span class="block text-[11px] uppercase tracking-widest text-gray-400">Perencanaan Biaya</span>
+                        <span class="block font-display font-semibold text-sm sm:text-base text-amberbrand mt-1">Kalkulator & Rincian Transparan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. LAYANAN (Asymmetric Editorial Layout) -->
+    <section id="layanan" class="py-20 lg:py-28 bg-offwhite border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-12 border-b border-charcoal/15 items-end">
+                <div class="lg:col-span-7">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdark block mb-3">01 / Bidang Pekerjaan</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-charcoal tracking-tight">
+                        Layanan Konstruksi & Fabrikasi
+                    </h2>
+                </div>
+                <div class="lg:col-span-5">
+                    <p class="text-industrial text-base leading-relaxed">
+                        Setiap pekerjaan dirancang menyesuaikan struktur bangunan, beban penggunaan, serta preferensi estetika arsitektur Anda.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Featured Primary Service (Konstruksi Baja - Full Width Split) -->
+            <div class="mt-12 bg-white border border-charcoal/15 grid grid-cols-1 lg:grid-cols-12 overflow-hidden">
+                <div class="lg:col-span-7 relative min-h-[280px] sm:min-h-[380px] overflow-hidden group">
+                    <img 
+                        src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80" 
+                        alt="Konstruksi Baja WF dan Rangka Bangunan"
+                        onerror="this.src='https://placehold.co/1000x650/2C3035/F5F4F0?text=Konstruksi+Baja'"
+                        class="w-full h-full object-cover img-zoom"
+                    >
+                    <div class="absolute top-4 left-4 bg-charcoal text-white text-xs font-mono uppercase px-3 py-1.5 tracking-wider">
+                        Struktur Utama
+                    </div>
+                </div>
+                <div class="lg:col-span-5 p-7 sm:p-10 lg:p-12 flex flex-col justify-between bg-white">
+                    <div>
+                        <span class="font-mono text-xs text-industrial uppercase tracking-widest">Layanan 01</span>
+                        <h3 class="font-display font-bold text-2xl sm:text-3xl text-charcoal mt-2 mb-4">
+                            Konstruksi Baja
+                        </h3>
+                        <p class="text-industrial text-base leading-relaxed mb-6">
+                            Pembangunan rangka struktur baja WF (Wide Flange), H-Beam, dan baja ringan untuk kebutuhan gudang, workshop, ruko, mezzanine lantai tambahan, hingga bangunan komersial bentang lebar.
+                        </p>
+                        <ul class="space-y-2.5 text-sm text-charcoal/85 border-t border-charcoal/10 pt-5 mb-8">
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-1.5 h-1.5 bg-amberdark"></span>
+                                <span>Struktur gudang, bengkel & bangunan industri</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-1.5 h-1.5 bg-amberdark"></span>
+                                <span>Konstruksi lantai mezzanine baja & bondek</span>
+                            </li>
+                            <li class="flex items-center gap-2.5">
+                                <span class="w-1.5 h-1.5 bg-amberdark"></span>
+                                <span>Rangka atap bentang lebar & pergudangan</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <button type="button" onclick="selectServiceAndScroll('Konstruksi Baja')" class="w-full sm:w-auto bg-charcoal hover:bg-amberbrand hover:text-charcoal text-white font-semibold text-sm px-6 py-3.5 transition-colors inline-flex items-center justify-center gap-2">
+                            <span>Konsultasi Konstruksi Baja</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Secondary 4 Services Grid (2x2 Architectural Grid) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-8">
+                <!-- Service 2: Kanopi Baja dan Galvalum -->
+                <article class="bg-white border border-charcoal/15 flex flex-col justify-between group">
+                    <div>
+                        <div class="aspect-[16/10] overflow-hidden relative bg-graphite">
+                            <img 
+                                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" 
+                                alt="Kanopi Baja dan Galvalum Rumah Modern"
+                                onerror="this.src='https://placehold.co/800x500/2C3035/F5F4F0?text=Kanopi+Baja+%26+Galvalum'"
+                                class="w-full h-full object-cover img-zoom"
+                            >
+                            <span class="absolute top-4 left-4 bg-charcoal/90 text-white text-xs font-mono px-3 py-1">02</span>
+                        </div>
+                        <div class="p-7 sm:p-8">
+                            <h3 class="font-display font-bold text-2xl text-charcoal mb-3">
+                                Kanopi Baja dan Galvalum
+                            </h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Pembuatan kanopi carport, teras, dan area jemur menggunakan rangka besi hollow galvanis, baja ringan, maupun kombinasi atap spandek pasir, alderon UPVC, dan polycarbonate.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-7 sm:px-8 pb-7 sm:pb-8 pt-2">
+                        <button type="button" onclick="selectServiceAndScroll('Kanopi Baja dan Galvalum')" class="border border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-semibold text-sm px-5 py-3 transition-colors inline-flex items-center gap-2">
+                            <span>Konsultasi Layanan</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Service 3: Pagar dan Gerbang Besi -->
+                <article class="bg-white border border-charcoal/15 flex flex-col justify-between group">
+                    <div>
+                        <div class="aspect-[16/10] overflow-hidden relative bg-graphite">
+                            <img 
+                                src="https://images.unsplash.com/photo-1558036117-15d82a90b9b1?auto=format&fit=crop&w=1000&q=80" 
+                                alt="Pagar dan Gerbang Besi Minimalis"
+                                onerror="this.src='https://placehold.co/800x500/2C3035/F5F4F0?text=Pagar+%26+Gerbang+Besi'"
+                                class="w-full h-full object-cover img-zoom"
+                            >
+                            <span class="absolute top-4 left-4 bg-charcoal/90 text-white text-xs font-mono px-3 py-1">03</span>
+                        </div>
+                        <div class="p-7 sm:p-8">
+                            <h3 class="font-display font-bold text-2xl text-charcoal mb-3">
+                                Pagar dan Gerbang Besi
+                            </h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Fabrikasi pagar dorong (sliding), pagar lipat, dan pintu gerbang besi hollow minimalis, plat cutting laser, maupun kombinasi woodplank untuk keamanan dan tampilan fasad bangunan.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-7 sm:px-8 pb-7 sm:pb-8 pt-2">
+                        <button type="button" onclick="selectServiceAndScroll('Pagar dan Gerbang Besi')" class="border border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-semibold text-sm px-5 py-3 transition-colors inline-flex items-center gap-2">
+                            <span>Konsultasi Layanan</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Service 4: Railing Tangga dan Balkon -->
+                <article class="bg-white border border-charcoal/15 flex flex-col justify-between group">
+                    <div>
+                        <div class="aspect-[16/10] overflow-hidden relative bg-graphite">
+                            <img 
+                                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80" 
+                                alt="Railing Tangga dan Balkon Besi Minimalis"
+                                onerror="this.src='https://placehold.co/800x500/2C3035/F5F4F0?text=Railing+Tangga+%26+Balkon'"
+                                class="w-full h-full object-cover img-zoom"
+                            >
+                            <span class="absolute top-4 left-4 bg-charcoal/90 text-white text-xs font-mono px-3 py-1">04</span>
+                        </div>
+                        <div class="p-7 sm:p-8">
+                            <h3 class="font-display font-bold text-2xl text-charcoal mb-3">
+                                Railing Tangga dan Balkon
+                            </h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Pembuatan railing tangga, pengaman balkon lantai atas, serta tangga putar maupun tangga rebah struktur besi dengan sambungan las halus dan finishing cat anti karat yang tahan lama.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-7 sm:px-8 pb-7 sm:pb-8 pt-2">
+                        <button type="button" onclick="selectServiceAndScroll('Railing Tangga dan Balkon')" class="border border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-semibold text-sm px-5 py-3 transition-colors inline-flex items-center gap-2">
+                            <span>Konsultasi Layanan</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Service 5: Fabrikasi Besi Custom -->
+                <article class="bg-white border border-charcoal/15 flex flex-col justify-between group">
+                    <div>
+                        <div class="aspect-[16/10] overflow-hidden relative bg-graphite">
+                            <img 
+                                src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80" 
+                                alt="Fabrikasi Besi Custom dan Pengelasan"
+                                onerror="this.src='https://placehold.co/800x500/2C3035/F5F4F0?text=Fabrikasi+Besi+Custom'"
+                                class="w-full h-full object-cover img-zoom"
+                            >
+                            <span class="absolute top-4 left-4 bg-charcoal/90 text-white text-xs font-mono px-3 py-1">05</span>
+                        </div>
+                        <div class="p-7 sm:p-8">
+                            <h3 class="font-display font-bold text-2xl text-charcoal mb-3">
+                                Fabrikasi Besi Custom
+                            </h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Pengerjaan komponen besi sesuai gambar kerja (shop drawing), seperti teralis jendela, pintu besi gudang, rak heavy-duty, rangka partisi industrial, hingga dudukan mesin.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-7 sm:px-8 pb-7 sm:pb-8 pt-2">
+                        <button type="button" onclick="selectServiceAndScroll('Fabrikasi Besi Custom')" class="border border-charcoal text-charcoal hover:bg-charcoal hover:text-white font-semibold text-sm px-5 py-3 transition-colors inline-flex items-center gap-2">
+                            <span>Konsultasi Layanan</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ESTIMASI HARGA & KALKULATOR INTERAKTIF -->
+    <section id="estimasi" class="py-20 lg:py-28 bg-charcoal text-white blueprint-grid border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-12 border-b border-white/15 items-end">
+                <div class="lg:col-span-7">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberbrand block mb-3">02 / Perencanaan Anggaran</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white tracking-tight">
+                        Estimasi Harga & Kalkulator Biaya
+                    </h2>
+                </div>
+                <div class="lg:col-span-5">
+                    <p class="text-gray-300 text-base leading-relaxed">
+                        Gunakan tabel acuan dan kalkulator simulasi di bawah ini untuk mendapatkan gambaran awal anggaran sebelum jadwal survei lokasi.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 mt-12 items-start">
+                <!-- Kiri: Tabel Harga Indikatif (7 Kolom) -->
+                <div class="lg:col-span-7">
+                    <div class="flex items-center justify-between mb-4">
+                        <h3 class="font-display font-bold text-xl text-white">Daftar Harga Indikatif Material</h3>
+                        <span class="text-xs font-mono text-amberbrand uppercase bg-amberbrand/10 border border-amberbrand/30 px-2.5 py-1">
+                            Simulasi Acuan
+                        </span>
+                    </div>
+
+                    <div class="overflow-x-auto border border-white/15 bg-graphite">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="border-b border-white/15 bg-black/30 text-xs font-mono uppercase tracking-wider text-gray-300">
+                                    <th class="py-4 px-4 sm:px-5">Jenis Pekerjaan</th>
+                                    <th class="py-4 px-4 sm:px-5">Spesifikasi Material</th>
+                                    <th class="py-4 px-4 sm:px-5">Satuan</th>
+                                    <th class="py-4 px-4 sm:px-5 text-right">Kisaran Harga</th>
+                                </tr>
+                            </thead>
+                            <tbody id="price-table-body" class="divide-y divide-white/10 text-sm">
+                                <!-- Diisi secara dinamis dari CONFIG_HARGA di JavaScript -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Catatan Penting Disclaimer -->
+                    <div class="mt-5 p-4 sm:p-5 bg-white/5 border-l-4 border-amberbrand text-xs sm:text-sm text-gray-300 leading-relaxed">
+                        <strong class="text-white block mb-1">Catatan Mengenai Estimasi Harga:</strong>
+                        Angka pada tabel dan kalkulator merupakan harga indikatif untuk membantu perencanaan awal, bukan harga mengikat resmi. Harga akhir dapat berubah menyesuaikan ketebalan besi, merek material, tingkat kerumitan desain, akses lokasi pemasangan, serta kondisi lapangan setelah survei.
+                    </div>
+                </div>
+
+                <!-- Kanan: Kalkulator Estimasi Biaya Interaktif (5 Kolom) -->
+                <div class="lg:col-span-5 bg-offwhite text-charcoal p-6 sm:p-8 border-2 border-amberbrand">
+                    <div class="border-b border-charcoal/15 pb-4 mb-6">
+                        <span class="text-xs font-mono uppercase tracking-widest text-amberdark font-bold">Simulasi Cepat</span>
+                        <h3 class="font-display font-bold text-2xl text-charcoal mt-1">
+                            Kalkulator Estimasi Biaya
+                        </h3>
+                    </div>
+
+                    <form id="calculator-form" class="space-y-5">
+                        <!-- 1. Pilih Jenis Pekerjaan -->
+                        <div>
+                            <label for="calc-service" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                1. Jenis Pekerjaan
+                            </label>
+                            <select id="calc-service" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm font-medium text-charcoal focus:outline-none focus:border-charcoal">
+                                <!-- Diisi otomatis dari JS -->
+                            </select>
+                        </div>
+
+                        <!-- 2. Pilih Material -->
+                        <div>
+                            <label for="calc-material" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                2. Pilihan Material
+                            </label>
+                            <select id="calc-material" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm font-medium text-charcoal focus:outline-none focus:border-charcoal">
+                                <!-- Diisi otomatis berdasarkan jenis pekerjaan -->
+                            </select>
+                        </div>
+
+                        <!-- 3. Input Panjang & Lebar -->
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label for="calc-length" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                    Panjang (Meter)
+                                </label>
+                                <input type="number" id="calc-length" min="0.5" step="0.1" value="6" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm font-mono font-semibold text-charcoal focus:outline-none focus:border-charcoal">
+                            </div>
+                            <div id="width-input-wrapper">
+                                <label for="calc-width" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                    Lebar (Meter)
+                                </label>
+                                <input type="number" id="calc-width" min="0.5" step="0.1" value="4" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm font-mono font-semibold text-charcoal focus:outline-none focus:border-charcoal">
+                            </div>
+                        </div>
+
+                        <!-- Hasil Perhitungan Otomatis -->
+                        <div class="bg-charcoal text-white p-5 space-y-3">
+                            <div class="flex justify-between items-center text-xs text-gray-400 border-b border-white/10 pb-2.5">
+                                <span>Volume / Luas Terhitung:</span>
+                                <span id="calc-area-output" class="font-mono text-sm font-bold text-white">24.00 m²</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs text-gray-400">
+                                <span>Harga Satuan Indikatif:</span>
+                                <span id="calc-unit-price-output" class="font-mono text-gray-200">Rp 450.000 / m²</span>
+                            </div>
+                            <div class="pt-2 border-t border-white/15">
+                                <span class="block text-[11px] uppercase tracking-wider text-amberbrand">Perkiraan Total Biaya:</span>
+                                <div id="calc-total-output" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">
+                                    Rp 10.800.000
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tombol Kirim Hasil Kalkulator ke Form Konsultasi -->
+                        <button type="button" id="apply-calc-btn" class="w-full bg-amberbrand hover:bg-amberdark text-charcoal font-bold text-sm py-3.5 px-5 uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
+                            <span>Ajukan Penawaran Ukuran Ini</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. GALERI PROYEK (Editorial Varied Masonry/Asymmetric Grid + Filter) -->
+    <section id="proyek" class="py-20 lg:py-28 bg-offwhite border-b border-charcoal/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Header & Filter Controls -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-charcoal/15">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdark block mb-3">03 / Referensi Pekerjaan</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-charcoal tracking-tight">
+                        Contoh Hasil & Model Pekerjaan
+                    </h2>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div id="gallery-filters" class="flex flex-wrap gap-2">
+                    <button type="button" data-filter="all" class="filter-btn active bg-charcoal text-white px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition-colors">
+                        Semua Kategori
+                    </button>
+                    <button type="button" data-filter="kanopi" class="filter-btn bg-white border border-charcoal/20 text-charcoal hover:border-charcoal px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition-colors">
+                        Kanopi Rumah
+                    </button>
+                    <button type="button" data-filter="pagar" class="filter-btn bg-white border border-charcoal/20 text-charcoal hover:border-charcoal px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition-colors">
+                        Pagar Minimalis
+                    </button>
+                    <button type="button" data-filter="railing" class="filter-btn bg-white border border-charcoal/20 text-charcoal hover:border-charcoal px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition-colors">
+                        Railing Tangga
+                    </button>
+                    <button type="button" data-filter="konstruksi" class="filter-btn bg-white border border-charcoal/20 text-charcoal hover:border-charcoal px-4 py-2.5 text-xs font-bold uppercase tracking-wider transition-colors">
+                        Konstruksi Baja
+                    </button>
+                </div>
+            </div>
+
+            <!-- Varied Editorial Gallery Grid (12-Column Asymmetric Layout) -->
+            <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-12 gap-6 mt-10">
+                
+                <!-- Item 1: Konstruksi Baja (Wide 7 cols) -->
+                <figure data-category="konstruksi" class="gallery-item md:col-span-7 bg-white border border-charcoal/15 overflow-hidden group">
+                    <div class="aspect-[16/10] overflow-hidden bg-graphite">
+                        <img 
+                            src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80" 
+                            alt="Rangka Konstruksi Baja WF Bangunan"
+                            onerror="this.src='https://placehold.co/900x560/2C3035/F5F4F0?text=Struktur+Rangka+Baja+WF'"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                    </div>
+                    <figcaption class="p-5 sm:p-6 flex items-start justify-between gap-4">
+                        <div>
+                            <span class="text-[11px] font-mono uppercase tracking-widest text-amberdark font-bold">Konstruksi Baja</span>
+                            <h3 class="font-display font-bold text-lg text-charcoal mt-1">Struktur Rangka Baja WF & Kolom Utama</h3>
+                            <p class="text-sm text-industrial mt-1">Fabrikasi sambungan baut presisi dan pengecatan dasar zinc chromate anti karat.</p>
+                        </div>
+                    </figcaption>
+                </figure>
+
+                <!-- Item 2: Kanopi Rumah (5 cols) -->
+                <figure data-category="kanopi" class="gallery-item md:col-span-5 bg-white border border-charcoal/15 overflow-hidden group">
+                    <div class="aspect-[4/3] md:aspect-auto md:h-[310px] overflow-hidden bg-graphite">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" 
+                            alt="Kanopi Carport Minimalis Rangka Besi"
+                            onerror="this.src='https://placehold.co/700x520/2C3035/F5F4F0?text=Kanopi+Carport+Minimalis'"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                    </div>
+                    <figcaption class="p-5 sm:p-6">
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-amberdark font-bold">Kanopi Rumah</span>
+                        <h3 class="font-display font-bold text-lg text-charcoal mt-1">Kanopi Carport Hollow Galvanis</h3>
+                        <p class="text-sm text-industrial mt-1">Model rangka flat minimalis dengan talang air tersembunyi untuk area parkir hunian.</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Item 3: Pagar Minimalis (5 cols) -->
+                <figure data-category="pagar" class="gallery-item md:col-span-5 bg-white border border-charcoal/15 overflow-hidden group">
+                    <div class="aspect-[4/3] md:aspect-auto md:h-[300px] overflow-hidden bg-graphite">
+                        <img 
+                            src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=900&q=80" 
+                            alt="Pagar Besi Minimalis Garis Vertikal"
+                            onerror="this.src='https://placehold.co/700x520/2C3035/F5F4F0?text=Pagar+Minimalis+Sliding'"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                    </div>
+                    <figcaption class="p-5 sm:p-6">
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-amberdark font-bold">Pagar Minimalis</span>
+                        <h3 class="font-display font-bold text-lg text-charcoal mt-1">Pagar Sliding Kisi Besi Vertikal</h3>
+                        <p class="text-sm text-industrial mt-1">Kombinasi rangka hollow tebal dan kisi rapat dengan finishing cat duco hitam doff.</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Item 4: Railing Tangga (7 cols) -->
+                <figure data-category="railing" class="gallery-item md:col-span-7 bg-white border border-charcoal/15 overflow-hidden group">
+                    <div class="aspect-[16/10] overflow-hidden bg-graphite">
+                        <img 
+                            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80" 
+                            alt="Railing Tangga Besi Minimalis Interior"
+                            onerror="this.src='https://placehold.co/900x560/2C3035/F5F4F0?text=Railing+Tangga+Minimalis'"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                    </div>
+                    <figcaption class="p-5 sm:p-6">
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-amberdark font-bold">Railing Tangga</span>
+                        <h3 class="font-display font-bold text-lg text-charcoal mt-1">Railing Tangga & Balkon Industrial</h3>
+                        <p class="text-sm text-industrial mt-1">Konstruksi pegangan besi hollow presisi dengan jarak jeruji yang aman dan proporsional.</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Item 5: Kanopi Atap Alderon (6 cols) -->
+                <figure data-category="kanopi" class="gallery-item md:col-span-6 bg-white border border-charcoal/15 overflow-hidden group">
+                    <div class="aspect-[16/9] overflow-hidden bg-graphite">
+                        <img 
+                            src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80" 
+                            alt="Kanopi Teras Belakang dan Area Terbuka"
+                            onerror="this.src='https://placehold.co/800x450/2C3035/F5F4F0?text=Kanopi+Teras+Besi+Hollow'"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                    </div>
+                    <figcaption class="p-5 sm:p-6">
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-amberdark font-bold">Kanopi Rumah</span>
+                        <h3 class="font-display font-bold text-lg text-charcoal mt-1">Kanopi Teras & Void Belakang</h3>
+                        <p class="text-sm text-industrial mt-1">Struktur rangka double hollow untuk meredam panas dan menjaga sirkulasi cahaya tetap optimal.</p>
+                    </figcaption>
+                </figure>
+
+                <!-- Item 6: Pagar & Gerbang Plat Cutting (6 cols) -->
+                <figure data-category="pagar" class="gallery-item md:col-span-6 bg-white border border-charcoal/15 overflow-hidden group">
+                    <div class="aspect-[16/9] overflow-hidden bg-graphite">
+                        <img 
+                            src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1000&q=80" 
+                            alt="Gerbang Besi Rumah Modern"
+                            onerror="this.src='https://placehold.co/800x450/2C3035/F5F4F0?text=Gerbang+Besi+Modern'"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                    </div>
+                    <figcaption class="p-5 sm:p-6">
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-amberdark font-bold">Pagar Minimalis</span>
+                        <h3 class="font-display font-bold text-lg text-charcoal mt-1">Pintu Gerbang Besi & Aksen Industrial</h3>
+                        <p class="text-sm text-industrial mt-1">Pengerjaan rel roda bearing kokoh untuk pengoperasian pintu gerbang yang ringan dan stabil.</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. MENGAPA MEMILIH KAMI (TENTANG KAMI) -->
+    <section id="tentang" class="py-20 lg:py-28 bg-white border-b border-charcoal/10 blueprint-grid-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Left Sticky Narrative -->
+                <div class="lg:col-span-5">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdark block mb-3">04 / Standar Kerja Kami</span>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl text-charcoal tracking-tight leading-tight mb-5">
+                        Mengapa Memilih Karya Baja Nusantara
+                    </h2>
+                    <p class="text-industrial text-base leading-relaxed mb-6">
+                        Dalam pekerjaan konstruksi besi dan baja, ketepatan ukuran dan kejujuran spesifikasi material menentukan kekuatan jangka panjang. Kami berkomitmen menjaga kualitas setiap tahapan fabrikasi hingga pemasangan di lokasi Anda.
+                    </p>
+                    <div class="p-6 bg-charcoal text-white">
+                        <p class="font-display font-semibold text-lg text-amberbrand mb-2">
+                            Fokus pada Ketahanan & Kerapian
+                        </p>
+                        <p class="text-sm text-gray-300 leading-relaxed">
+                            Setiap sambungan pengelasan dibersihkan dan dilapisi perlindungan anti karat sebelum tahap pengecatan akhir dilakukan.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Structured Pillars (5 Keunggulan Utama) -->
+                <div class="lg:col-span-7 divide-y divide-charcoal/15 border-t border-b border-charcoal/15 bg-offwhite/70">
+                    <!-- Keunggulan 1 -->
+                    <div class="p-6 sm:p-8 flex flex-col sm:flex-row gap-4 sm:gap-8">
+                        <span class="font-mono text-sm font-bold text-amberdark pt-1">01</span>
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-charcoal mb-2">Pengerjaan Sesuai Kebutuhan</h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Desain, dimensi, dan model konstruksi disesuaikan sepenuhnya dengan kondisi arsitektur bangunan serta fungsi ruang yang Anda inginkan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Keunggulan 2 -->
+                    <div class="p-6 sm:p-8 flex flex-col sm:flex-row gap-4 sm:gap-8">
+                        <span class="font-mono text-sm font-bold text-amberdark pt-1">02</span>
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-charcoal mb-2">Pemilihan Material yang Tepat</h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Kami merekomendasikan jenis profil baja, ketebalan besi hollow, serta jenis penutup atap yang paling ideal dari sisi kekuatan struktur maupun ketahanan cuaca.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Keunggulan 3 -->
+                    <div class="p-6 sm:p-8 flex flex-col sm:flex-row gap-4 sm:gap-8">
+                        <span class="font-mono text-sm font-bold text-amberdark pt-1">03</span>
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-charcoal mb-2">Perencanaan Biaya yang Transparan</h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Rincian spesifikasi bahan dan perhitungan biaya disampaikan secara jelas di awal sebelum pengerjaan dimulai agar selaras dengan anggaran Anda.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Keunggulan 4 -->
+                    <div class="p-6 sm:p-8 flex flex-col sm:flex-row gap-4 sm:gap-8">
+                        <span class="font-mono text-sm font-bold text-amberdark pt-1">04</span>
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-charcoal mb-2">Komunikasi dan Konsultasi</h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Tim kami terbuka berdiskusi mulai dari tahap perencanaan awal, penyesuaian gambar kerja, hingga pembaruan progres fabrikasi di bengkel.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Keunggulan 5 -->
+                    <div class="p-6 sm:p-8 flex flex-col sm:flex-row gap-4 sm:gap-8">
+                        <span class="font-mono text-sm font-bold text-amberdark pt-1">05</span>
+                        <div>
+                            <h3 class="font-display font-bold text-xl text-charcoal mb-2">Perhatian terhadap Kualitas Pengerjaan</h3>
+                            <p class="text-industrial text-sm sm:text-base leading-relaxed">
+                                Mengutamakan presisi pemotongan, kekuatan titik las, kelurusan pemasangan, dan kebersihan area kerja saat instalasi berlangsung.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. PROSES PENGERJAAN (6 Tahapan Terstruktur) -->
+    <section class="py-20 lg:py-24 bg-graphite text-white border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberbrand block mb-3">05 / Alur Kerja</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
+                    Tahapan Proses Pengerjaan
+                </h2>
+                <p class="text-gray-300 text-base mt-3">
+                    Alur kerja sistematis dari diskusi awal hingga serah terima hasil akhir di lokasi proyek.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-white/15 border border-white/15">
+                <!-- Step 1 -->
+                <div class="bg-charcoal p-7 sm:p-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="font-display font-bold text-3xl text-amberbrand">01</span>
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-gray-400">Tahap Awal</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">Konsultasi Kebutuhan</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Diskusi mengenai jenis pekerjaan, referensi model, perkiraan ukuran, dan kebutuhan fungsional bangunan Anda.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-charcoal p-7 sm:p-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="font-display font-bold text-3xl text-amberbrand">02</span>
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-gray-400">Validasi Lapangan</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">Pengukuran dan Survei</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Kunjungan ke lokasi untuk mengambil ukuran aktual, mengecek kondisi dudukan struktur, dan memastikan detail teknis.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-charcoal p-7 sm:p-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="font-display font-bold text-3xl text-amberbrand">03</span>
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-gray-400">Kesepakatan</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">Penawaran Harga</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Penyampaian rincian spesifikasi material, estimasi waktu pengerjaan, dan penawaran biaya yang transparan.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-charcoal p-7 sm:p-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="font-display font-bold text-3xl text-amberbrand">04</span>
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-gray-400">Workshop & Site</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">Produksi dan Pengerjaan</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Proses pemotongan, perakitan, pengelasan, pengecatan dasar di workshop, dilanjutkan instalasi di lokasi.
+                    </p>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="bg-charcoal p-7 sm:p-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="font-display font-bold text-3xl text-amberbrand">05</span>
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-gray-400">Kontrol Kualitas</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">Pemeriksaan Hasil</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Pengecekan kekuatan sambungan, kelurusan struktur, fungsi engsel/rel, serta kerapian finishing cat akhir.
+                    </p>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="bg-charcoal p-7 sm:p-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="font-display font-bold text-3xl text-amberbrand">06</span>
+                        <span class="text-[11px] font-mono uppercase tracking-widest text-gray-400">Selesai</span>
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-white mb-2.5">Serah Terima</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Pembersihan area pemasangan dan serah terima hasil pekerjaan bersama pemilik bangunan setelah seluruh detail sesuai.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FAQ (Pertanyaan Umum) -->
+    <section class="py-20 lg:py-24 bg-offwhite border-b border-charcoal/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberdark block mb-3">06 / Informasi Tambahan</span>
+                <h2 class="font-display font-bold text-3xl sm:text-4xl text-charcoal tracking-tight">
+                    Pertanyaan yang Sering Diajukan
+                </h2>
+            </div>
+
+            <div class="space-y-3" id="faq-container">
+                <!-- FAQ 1 -->
+                <div class="bg-white border border-charcoal/15">
+                    <button type="button" class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-charcoal focus:outline-none">
+                        <span>Apakah bisa membuat desain custom?</span>
+                        <span class="faq-icon font-mono text-xl text-amberdark transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-industrial text-sm sm:text-base leading-relaxed border-t border-charcoal/10 pt-4">
+                        Ya, seluruh pekerjaan kami dapat dibuat secara custom. Anda dapat mengirimkan referensi foto, sketsa kasar, maupun gambar kerja arsitek, lalu tim kami akan menyesuaikan proporsi ukuran dan spesifikasi materialnya.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white border border-charcoal/15">
+                    <button type="button" class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-charcoal focus:outline-none">
+                        <span>Apakah bisa survei lokasi?</span>
+                        <span class="faq-icon font-mono text-xl text-amberdark transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-industrial text-sm sm:text-base leading-relaxed border-t border-charcoal/10 pt-4">
+                        Bisa. Setelah konsultasi awal dan kesesuaian estimasi anggaran, tim kami dapat menjadwalkan kunjungan survei ke lokasi Anda untuk melakukan pengukuran presisi dan melihat kondisi lapangan secara langsung.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white border border-charcoal/15">
+                    <button type="button" class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-charcoal focus:outline-none">
+                        <span>Bagaimana cara menghitung estimasi harga?</span>
+                        <span class="faq-icon font-mono text-xl text-amberdark transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-industrial text-sm sm:text-base leading-relaxed border-t border-charcoal/10 pt-4">
+                        Umumnya pekerjaan seperti kanopi, pagar, dan konstruksi lantai dihitung berdasarkan luas area (panjang × lebar dalam meter persegi / m²), sedangkan railing tangga atau balkon dihitung per meter lari (m'). Anda dapat menggunakan fitur Kalkulator Estimasi di halaman ini untuk simulasi awal.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white border border-charcoal/15">
+                    <button type="button" class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-charcoal focus:outline-none">
+                        <span>Apakah bisa menggunakan material pilihan pelanggan?</span>
+                        <span class="faq-icon font-mono text-xl text-amberdark transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-industrial text-sm sm:text-base leading-relaxed border-t border-charcoal/10 pt-4">
+                        Tentu. Anda dapat menentukan spesifikasi ketebalan besi hollow, jenis profil baja (WF/H-Beam), maupun jenis penutup atap (seperti Alderon, Spandek Pasir, Solarflat, atau Kaca Tempered) sesuai kebutuhan dan anggaran Anda.
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-white border border-charcoal/15">
+                    <button type="button" class="faq-btn w-full text-left px-6 py-5 flex items-center justify-between gap-4 font-display font-bold text-base sm:text-lg text-charcoal focus:outline-none">
+                        <span>Bagaimana cara memesan?</span>
+                        <span class="faq-icon font-mono text-xl text-amberdark transition-transform">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-5 text-industrial text-sm sm:text-base leading-relaxed border-t border-charcoal/10 pt-4">
+                        Silakan isi formulir konsultasi di bagian bawah halaman ini dengan mencantumkan jenis pekerjaan, perkiraan ukuran, dan lokasi proyek. Klik tombol kirim untuk terhubung langsung ke WhatsApp admin kami guna mengatur jadwal konsultasi atau survei.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. CALL TO ACTION & FORMULIR KONSULTASI WHATSAPP -->
+    <section id="konsultasi" class="py-20 lg:py-28 bg-charcoal text-white blueprint-grid">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left CTA Narrative -->
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block bg-amberbrand text-charcoal font-mono text-xs font-bold uppercase tracking-widest px-3 py-1 mb-6">
+                            Mulai Proyek Anda
+                        </span>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white leading-tight mb-6">
+                            Rencanakan Konstruksi Anda Bersama Kami.
+                        </h2>
+                        <p class="text-gray-300 text-base leading-relaxed mb-8">
+                            Konsultasikan kebutuhan kanopi, pagar, railing, atau struktur baja bangunan Anda. Lengkapi data singkat di samping untuk menyusun pesan konsultasi otomatis melalui WhatsApp.
+                        </p>
+
+                        <!-- Direct WhatsApp Quick Button -->
+                        <div class="p-6 bg-graphite border border-white/15 mb-8">
+                            <span class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Kontak Langsung WhatsApp</span>
+                            <p id="display-wa-number" class="font-mono text-lg font-bold text-white mb-4">
+                                +62 812-0000-0000
+                            </p>
+                            <a id="direct-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="w-full bg-amberbrand hover:bg-amberdark text-charcoal font-bold text-sm py-3.5 px-5 uppercase tracking-wider transition-colors inline-flex items-center justify-center gap-2.5">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                <span>Chat WhatsApp Sekarang</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="border-t border-white/15 pt-6 text-xs text-gray-400 space-y-1.5">
+                        <p>Jam Operasional: Senin – Sabtu, 08.00 – 17.00 WIB</p>
+                        <p id="display-address">Workshop: [Alamat Lengkap Workshop Perusahaan Anda]</p>
+                    </div>
+                </div>
+
+                <!-- Right Consultation Form -->
+                <div class="lg:col-span-7 bg-offwhite text-charcoal p-6 sm:p-10 border border-white/20">
+                    <div class="border-b border-charcoal/15 pb-5 mb-6">
+                        <h3 class="font-display font-bold text-2xl text-charcoal">
+                            Formulir Konsultasi & Permintaan Penawaran
+                        </h3>
+                        <p class="text-sm text-industrial mt-1">
+                            Isi detail rencana pekerjaan Anda, lalu kirim langsung ke WhatsApp kami.
+                        </p>
+                    </div>
+
+                    <form id="consultation-form" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Nama -->
+                            <div>
+                                <label for="form-name" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                    Nama Lengkap <span class="text-red-600">*</span>
+                                </label>
+                                <input type="text" id="form-name" required placeholder="Contoh: Budi Santoso" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal">
+                            </div>
+
+                            <!-- Nomor WhatsApp -->
+                            <div>
+                                <label for="form-wa" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                    Nomor WhatsApp <span class="text-red-600">*</span>
+                                </label>
+                                <input type="tel" id="form-wa" required placeholder="Contoh: 081234567890" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <!-- Jenis Pekerjaan -->
+                            <div>
+                                <label for="form-service" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                    Jenis Pekerjaan <span class="text-red-600">*</span>
+                                </label>
+                                <select id="form-service" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm font-medium text-charcoal focus:outline-none focus:border-charcoal">
+                                    <option value="Kanopi Baja dan Galvalum">Kanopi Baja dan Galvalum</option>
+                                    <option value="Pagar dan Gerbang Besi">Pagar dan Gerbang Besi</option>
+                                    <option value="Railing Tangga dan Balkon">Railing Tangga dan Balkon</option>
+                                    <option value="Konstruksi Baja">Konstruksi Baja</option>
+                                    <option value="Fabrikasi Besi Custom">Fabrikasi Besi Custom</option>
+                                </select>
+                            </div>
+
+                            <!-- Perkiraan Ukuran -->
+                            <div>
+                                <label for="form-size" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                    Perkiraan Ukuran
+                                </label>
+                                <input type="text" id="form-size" placeholder="Contoh: 6m x 4m (24 m²)" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal">
+                            </div>
+                        </div>
+
+                        <!-- Lokasi Proyek -->
+                        <div>
+                            <label for="form-location" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                Lokasi / Area Pemasangan <span class="text-red-600">*</span>
+                            </label>
+                            <input type="text" id="form-location" required placeholder="Contoh: Kecamatan / Kota lokasi bangunan" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal">
+                        </div>
+
+                        <!-- Catatan Tambahan -->
+                        <div>
+                            <label for="form-notes" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
+                                Catatan / Spesifikasi yang Diinginkan
+                            </label>
+                            <textarea id="form-notes" rows="3" placeholder="Tuliskan model yang diinginkan, pilihan material, atau rencana jadwal survei..." class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal"></textarea>
+                        </div>
+
+                        <!-- Feedback Message Box (Pengganti alert) -->
+                        <div id="form-feedback" class="hidden p-4 text-sm font-medium border"></div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full bg-charcoal hover:bg-amberbrand hover:text-charcoal text-white font-bold text-sm py-4 px-6 uppercase tracking-wider transition-colors flex items-center justify-center gap-3">
+                            <span>Kirim Konsultasi via WhatsApp</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FOOTER -->
+    <footer class="bg-[#0E0F11] text-gray-400 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Kolom 1: Identitas Perusahaan (5 cols) -->
+                <div class="lg:col-span-5">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-8 h-8 bg-amberbrand text-charcoal flex items-center justify-center font-display font-bold text-base">
+                            KB
+                        </div>
+                        <span class="font-display font-bold text-lg tracking-wider uppercase text-white">
+                            KARYA BAJA NUSANTARA
+                        </span>
+                    </div>
+                    <p class="text-sm text-gray-400 leading-relaxed max-w-md mb-6">
+                        Usaha konstruksi baja dan fabrikasi besi yang melayani pembuatan kanopi, pagar minimalis, railing tangga dan balkon, serta pengerjaan struktur baja custom untuk hunian maupun bangunan komersial.
+                    </p>
+                    <!-- Social Links Placeholder -->
+                    <div id="footer-socials" class="flex items-center gap-4 text-xs font-mono uppercase tracking-wider">
+                        <!-- Diisi otomatis dari CONFIG_BISNIS -->
+                    </div>
+                </div>
+
+                <!-- Kolom 2: Ringkasan Layanan (3 cols) -->
+                <div class="lg:col-span-3">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-5">
+                        Layanan Utama
+                    </h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#layanan" class="hover:text-amberbrand transition-colors">Kanopi Baja & Galvalum</a></li>
+                        <li><a href="#layanan" class="hover:text-amberbrand transition-colors">Pagar & Gerbang Besi</a></li>
+                        <li><a href="#layanan" class="hover:text-amberbrand transition-colors">Railing Tangga & Balkon</a></li>
+                        <li><a href="#layanan" class="hover:text-amberbrand transition-colors">Konstruksi Baja WF</a></li>
+                        <li><a href="#layanan" class="hover:text-amberbrand transition-colors">Fabrikasi Besi Custom</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Navigasi & Kontak (4 cols) -->
+                <div class="lg:col-span-4">
+                    <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-5">
+                        Informasi Kontak
+                    </h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-3">
+                            <span class="text-amberbrand font-mono text-xs mt-1">WA:</span>
+                            <span id="footer-wa">+62 812-0000-0000</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-amberbrand font-mono text-xs mt-1">EM:</span>
+                            <span id="footer-email">kontak@karyabajanusantara.co.id</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <span class="text-amberbrand font-mono text-xs mt-1">AL:</span>
+                            <span id="footer-address">[Alamat Workshop & Kantor Operasional]</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-4 text-xs uppercase tracking-wider">
+                        <a href="#beranda" class="hover:text-white">Beranda</a>
+                        <a href="#estimasi" class="hover:text-white">Estimasi Harga</a>
+                        <a href="#proyek" class="hover:text-white">Proyek</a>
+                        <a href="#tentang" class="hover:text-white">Tentang Kami</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+                <p>&copy; <span id="current-year"></span> Karya Baja Nusantara. Hak Cipta Dilindungi.</p>
+                <p>Konstruksi Baja & Fabrikasi Besi</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         JAVASCRIPT: KONFIGURASI TERPUSAT, KALKULATOR, GALERI & WHATSAPP
+         ===================================================================== -->
+    <script>
+        /**
+         * 1. KONFIGURASI DATA BISNIS (Mudah diubah di satu tempat)
+         */
+        const CONFIG_BISNIS = {
+            namaPerusahaan: "Karya Baja Nusantara",
+            nomorWhatsApp: "6281200000000", // Format internasional tanpa tanda + (contoh: 6281234567890)
+            tampilanWhatsApp: "+62 812-0000-0000",
+            email: "kontak@karyabajanusantara.co.id",
+            alamat: "[Alamat Workshop & Kantor — Silakan Sesuaikan]",
+            sosialMedia: [
+                { nama: "Instagram", url: "https://instagram.com" },
+                { nama: "Facebook", url: "https://facebook.com" }
+            ]
+        };
+
+        /**
+         * 2. KONFIGURASI HARGA INDIKATIF (Angka simulasi yang mudah diedit)
+         * unitType: 'area' (panjang x lebar = m²) atau 'linear' (panjang saja = m')
+         */
+        const CONFIG_HARGA = [
+            {
+                id: "kanopi",
+                pekerjaan: "Kanopi Baja dan Galvalum",
+                unitType: "area",
+                satuanLabel: "m²",
+                opsiMaterial: [
+                    { nama: "Rangka Baja Ringan + Atap Spandek Polos", harga: 280000 },
+                    { nama: "Rangka Besi Hollow Galvanis + Spandek Pasir", harga: 450000 },
+                    { nama: "Rangka Besi Hollow Galvanis + Atap Alderon UPVC", harga: 650000 },
+                    { nama: "Rangka Besi Hollow Tebal + Atap Solarflat / Kaca", harga: 950000 }
+                ]
+            },
+            {
+                id: "pagar",
+                pekerjaan: "Pagar dan Gerbang Besi",
+                unitType: "area",
+                satuanLabel: "m²",
+                opsiMaterial: [
+                    { nama: "Besi Hollow Galvanis Minimalis Standar", harga: 550000 },
+                    { nama: "Besi Hollow Galvanis Tebal + Kisi Rapat", harga: 750000 },
+                    { nama: "Kombinasi Besi Hollow + Plat Cutting / Woodplank", harga: 950000 }
+                ]
+            },
+            {
+                id: "railing",
+                pekerjaan: "Railing Tangga dan Balkon",
+                unitType: "linear",
+                satuanLabel: "m' (meter lari)",
+                opsiMaterial: [
+                    { nama: "Railing Besi Hollow Minimalis Vertikal/Horizontal", harga: 450000 },
+                    { nama: "Railing Besi Hollow + Pegangan Kayu / Plat", harga: 650000 },
+                    { nama: "Railing Balkon Besi Kombinasi Kaca Tempered", harga: 1150000 }
+                ]
+            },
+            {
+                id: "konstruksi",
+                pekerjaan: "Konstruksi Baja",
+                unitType: "area",
+                satuanLabel: "m²",
+                opsiMaterial: [
+                    { nama: "Konstruksi Mezzanine Besi Hollow / CNP + Bondek", harga: 850000 },
+                    { nama: "Struktur Rangka Gudang / Workshop Baja WF", harga: 1350000 }
+                ]
+            },
+            {
+                id: "custom",
+                pekerjaan: "Fabrikasi Besi Custom",
+                unitType: "area",
+                satuanLabel: "m²",
+                opsiMaterial: [
+                    { nama: "Teralis Jendela / Pintu Pengaman Besi Nako/Hollow", harga: 400000 },
+                    { nama: "Partisi / Rak Industrial Custom (Estimasi Luas)", harga: 600000 }
+                ]
+            }
+        ];
+
+        // Helper Format Rupiah
+        function formatRupiah(angka) {
+            return new Intl.NumberFormat('id-ID', {
+                style: 'currency',
+                currency: 'IDR',
+                minimumFractionDigits: 0,
+                maximumFractionDigits: 0
+            }).format(angka);
+        }
+
+        // Inisialisasi Konten Dinamis saat DOM Siap
+        document.addEventListener('DOMContentLoaded', () => {
+            initBusinessInfo();
+            initPriceTableAndCalculator();
+            initMobileMenu();
+            initGalleryFilter();
+            initFAQ();
+            initConsultationForm();
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+
+        /**
+         * Menampilkan Informasi Kontak dari CONFIG_BISNIS
+         */
+        function initBusinessInfo() {
+            const waText = CONFIG_BISNIS.tampilanWhatsApp;
+            const waUrl = `https://wa.me/${CONFIG_BISNIS.nomorWhatsApp}?text=${encodeURIComponent("Halo Karya Baja Nusantara, saya ingin berkonsultasi mengenai kebutuhan konstruksi/fabrikasi besi.")}`;
+
+            document.getElementById('display-wa-number').textContent = waText;
+            document.getElementById('direct-wa-btn').href = waUrl;
+            document.getElementById('display-address').textContent = `Workshop: ${CONFIG_BISNIS.alamat}`;
+
+            document.getElementById('footer-wa').textContent = waText;
+            document.getElementById('footer-email').textContent = CONFIG_BISNIS.email;
+            document.getElementById('footer-address').textContent = CONFIG_BISNIS.alamat;
+
+            const socialContainer = document.getElementById('footer-socials');
+            socialContainer.innerHTML = CONFIG_BISNIS.sosialMedia.map(sosmed => `
+                <a href="${sosmed.url}" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-amberbrand border border-white/15 px-3 py-1.5 transition-colors">
+                    ${sosmed.nama}
+                </a>
+            `).join('');
+        }
+
+        /**
+         * Membangun Tabel Harga & Kalkulator Estimasi Interaktif
+         */
+        function initPriceTableAndCalculator() {
+            const tableBody = document.getElementById('price-table-body');
+            const serviceSelect = document.getElementById('calc-service');
+            const materialSelect = document.getElementById('calc-material');
+            const lengthInput = document.getElementById('calc-length');
+            const widthInput = document.getElementById('calc-width');
+            const widthWrapper = document.getElementById('width-input-wrapper');
+
+            // 1. Render Baris Tabel Harga Indikatif
+            let tableRowsHTML = '';
+            CONFIG_HARGA.forEach(item => {
+                item.opsiMaterial.forEach((mat, idx) => {
+                    tableRowsHTML += `
+                        <tr class="hover:bg-white/[0.03] transition-colors">
+                            <td class="py-3.5 px-4 sm:px-5 font-semibold text-white align-top">
+                                ${idx === 0 ? item.pekerjaan : `<span class="text-gray-500 text-xs">— ${item.pekerjaan}</span>`}
+                            </td>
+                            <td class="py-3.5 px-4 sm:px-5 text-gray-300">${mat.nama}</td>
+                            <td class="py-3.5 px-4 sm:px-5 font-mono text-xs text-gray-400">${item.satuanLabel}</td>
+                            <td class="py-3.5 px-4 sm:px-5 font-mono font-semibold text-amberbrand text-right whitespace-nowrap">
+                                ${formatRupiah(mat.harga)}
+                            </td>
+                        </tr>
+                    `;
+                });
+            });
+            tableBody.innerHTML = tableRowsHTML;
+
+            // 2. Isi Dropdown Jenis Pekerjaan pada Kalkulator
+            serviceSelect.innerHTML = CONFIG_HARGA.map((item, index) => `
+                <option value="${index}">${item.pekerjaan}</option>
+            `).join('');
+
+            // Fungsi memperbarui opsi material saat jenis pekerjaan berubah
+            function updateMaterialOptions() {
+                const selectedService = CONFIG_HARGA[serviceSelect.value];
+                materialSelect.innerHTML = selectedService.opsiMaterial.map((mat, idx) => `
+                    <option value="${idx}">${mat.nama} (${formatRupiah(mat.harga)}/${selectedService.satuanLabel.split(' ')[0]})</option>
+                `).join('');
+
+                // Tampilkan atau sembunyikan input lebar jika satuan meter lari (m')
+                if (selectedService.unitType === 'linear') {
+                    widthWrapper.classList.add('opacity-40', 'pointer-events-none');
+                    widthInput.disabled = true;
+                } else {
+                    widthWrapper.classList.remove('opacity-40', 'pointer-events-none');
+                    widthInput.disabled = false;
+                }
+
+                calculateEstimate();
+            }
+
+            // Fungsi menghitung luas & total biaya secara otomatis
+            function calculateEstimate() {
+                const selectedService = CONFIG_HARGA[serviceSelect.value];
+                const selectedMaterial = selectedService.opsiMaterial[materialSelect.value];
+                
+                const panjang = Math.max(0, parseFloat(lengthInput.value) || 0);
+                const lebar = Math.max(0, parseFloat(widthInput.value) || 0);
+
+                let volume = 0;
+                let satuanSingkat = selectedService.satuanLabel.split(' ')[0];
+
+                if (selectedService.unitType === 'linear') {
+                    volume = panjang;
+                } else {
+                    volume = panjang * lebar;
+                }
+
+                const totalBiaya = volume * selectedMaterial.harga;
+
+                document.getElementById('calc-area-output').textContent = `${volume.toFixed(2)} ${satuanSingkat}`;
+                document.getElementById('calc-unit-price-output').textContent = `${formatRupiah(selectedMaterial.harga)} / ${satuanSingkat}`;
+                document.getElementById('calc-total-output').textContent = formatRupiah(totalBiaya);
+            }
+
+            // Event Listeners Kalkulator
+            serviceSelect.addEventListener('change', updateMaterialOptions);
+            materialSelect.addEventListener('change', calculateEstimate);
+            lengthInput.addEventListener('input', calculateEstimate);
+            widthInput.addEventListener('input', calculateEstimate);
+
+            // Tombol "Ajukan Penawaran Ukuran Ini" -> Mengisi form konsultasi otomatis
+            document.getElementById('apply-calc-btn').addEventListener('click', () => {
+                const selectedService = CONFIG_HARGA[serviceSelect.value];
+                const selectedMaterial = selectedService.opsiMaterial[materialSelect.value];
+                const panjang = parseFloat(lengthInput.value) || 0;
+                const lebar = parseFloat(widthInput.value) || 0;
+                const totalText = document.getElementById('calc-total-output').textContent;
+                const areaText = document.getElementById('calc-area-output').textContent;
+
+                // Isi field pada form konsultasi
+                const formService = document.getElementById('form-service');
+                const formSize = document.getElementById('form-size');
+                const formNotes = document.getElementById('form-notes');
+
+                formService.value = selectedService.pekerjaan;
+                if (selectedService.unitType === 'linear') {
+                    formSize.value = `Panjang ${panjang}m (${areaText})`;
+                } else {
+                    formSize.value = `${panjang}m x ${lebar}m (${areaText})`;
+                }
+                formNotes.value = `Simulasi kalkulator: ${selectedMaterial.nama} — Perkiraan awal ${totalText}. Mohon informasi untuk jadwal survei.`;
+
+                // Scroll halus ke form konsultasi
+                document.getElementById('konsultasi').scrollIntoView({ behavior: 'smooth' });
+                document.getElementById('form-name').focus();
+            });
+
+            // Jalankan inisialisasi pertama
+            updateMaterialOptions();
+        }
+
+        /**
+         * Helper tombol konsultasi dari kartu layanan
+         */
+        function selectServiceAndScroll(serviceName) {
+            const formService = document.getElementById('form-service');
+            if (formService) {
+                formService.value = serviceName;
+            }
+            document.getElementById('konsultasi').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                document.getElementById('form-name').focus();
+            }, 500);
+        }
+
+        /**
+         * Navigasi Mobile Menu Toggle
+         */
+        function initMobileMenu() {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const iconOpen = document.getElementById('icon-open');
+            const iconClose = document.getElementById('icon-close');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMenu() {
+                const isHidden = menu.classList.contains('hidden');
+                if (isHidden) {
+                    menu.classList.remove('hidden');
+                    iconOpen.classList.add('hidden');
+                    iconClose.classList.remove('hidden');
+                } else {
+                    menu.classList.add('hidden');
+                    iconOpen.classList.remove('hidden');
+                    iconClose.classList.add('hidden');
+                }
+            }
+
+            btn.addEventListener('click', toggleMenu);
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!menu.classList.contains('hidden')) {
+                        toggleMenu();
+                    }
+                });
+            });
+        }
+
+        /**
+         * Filter Kategori Galeri Proyek
+         */
+        function initGalleryFilter() {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const items = document.querySelectorAll('.gallery-item');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Reset active state
+                    filterBtns.forEach(b => {
+                        b.classList.remove('active', 'bg-charcoal', 'text-white');
+                        b.classList.add('bg-white', 'text-charcoal', 'border', 'border-charcoal/20');
+                    });
+
+                    // Set active button
+                    btn.classList.add('active', 'bg-charcoal', 'text-white');
+                    btn.classList.remove('bg-white', 'text-charcoal', 'border', 'border-charcoal/20');
+
+                    const filterValue = btn.getAttribute('data-filter');
+
+                    items.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.classList.remove('hidden');
+                        } else {
+                            item.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        }
+
+        /**
+         * Accordion FAQ Interaktif
+         */
+        function initFAQ() {
+            const faqBtns = document.querySelectorAll('.faq-btn');
+            faqBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const content = btn.nextElementSibling;
+                    const icon = btn.querySelector('.faq-icon');
+                    const isOpen = !content.classList.contains('hidden');
+
+                    // Tutup semua FAQ lain agar rapi
+                    document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+                    document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+
+                    if (!isOpen) {
+                        content.classList.remove('hidden');
+                        icon.textContent = '−';
+                    }
+                });
+            });
+        }
+
+        /**
+         * Form Konsultasi & Penyusun Pesan WhatsApp Otomatis
+         */
+        function initConsultationForm() {
+            const form = document.getElementById('consultation-form');
+            const feedbackBox = document.getElementById('form-feedback');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                const nama = document.getElementById('form-name').value.trim();
+                const waUser = document.getElementById('form-wa').value.trim();
+                const pekerjaan = document.getElementById('form-service').value;
+                const ukuran = document.getElementById('form-size').value.trim() || "Belum diukur / Perlu survei";
+                const lokasi = document.getElementById('form-location').value.trim();
+                const catatan = document.getElementById('form-notes').value.trim() || "-";
+
+                if (!nama || !waUser || !lokasi) {
+                    feedbackBox.className = "p-4 text-sm font-medium border border-red-600 bg-red-50 text-red-800 block";
+                    feedbackBox.textContent = "Mohon lengkapi Nama Lengkap, Nomor WhatsApp, dan Lokasi Pemasangan.";
+                    return;
+                }
+
+                // Susun format pesan WhatsApp yang rapi dan profesional
+                const pesanWA = 
+`Halo *${CONFIG_BISNIS.namaPerusahaan}*, saya ingin berkonsultasi mengenai rencana pengerjaan konstruksi/fabrikasi besi:
+
+*Nama:* ${nama}
+*No. WhatsApp:* ${waUser}
+*Jenis Pekerjaan:* ${pekerjaan}
+*Perkiraan Ukuran:* ${ukuran}
+*Lokasi Pemasangan:* ${lokasi}
+*Catatan:* ${catatan}
+
+Mohon informasi lebih lanjut terkait estimasi dan jadwal survei. Terima kasih.`;
+
+                const whatsappURL = `https://wa.me/${CONFIG_BISNIS.nomorWhatsApp}?text=${encodeURIComponent(pesanWA)}`;
+
+                // Tampilkan pesan konfirmasi visual sebelum membuka WhatsApp
+                feedbackBox.className = "p-4 text-sm font-medium border border-emerald-700 bg-emerald-50 text-emerald-900 block";
+                feedbackBox.innerHTML = `Pesan konsultasi siap dikirim. Mengalihkan ke WhatsApp... Jika tidak terbuka otomatis, <a href="${whatsappURL}" target="_blank" rel="noopener noreferrer" class="underline font-bold">klik di sini</a>.`;
+
+                window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+            });
+        }
+    </script>
+</body>
+</html>
