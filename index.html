@@ -86,7 +86,7 @@
 <body class="antialiased selection:bg-amberbrand selection:text-charcoal">
 
     <!-- =====================================================================
-         KONFIGURASI UTAMA BISNIS & HARGA (Dapat diedit di bagian <script> bawah)
+         KONFIGURASI HARGA (Dapat diedit di bagian <script> bawah)
          ===================================================================== -->
 
     <!-- 1. NAVIGATION BAR -->
@@ -120,7 +120,7 @@
                 <!-- CTA Button Desktop -->
                 <div class="hidden lg:flex items-center gap-4">
                     <a href="#konsultasi" class="bg-amberbrand hover:bg-amberdark text-charcoal font-semibold text-sm px-5 py-2.5 transition-colors inline-flex items-center gap-2">
-                        <span>Hubungi Kami</span>
+                        <span>Coba Simulasi</span>
                         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                             <path stroke-linecap="square" stroke-linejoin="miter" d="M5 12h14M13 6l6 6-6 6"/>
                         </svg>
@@ -149,7 +149,7 @@
                 <a href="#tentang" class="mobile-link block px-3 py-3 text-base font-medium text-gray-200 hover:bg-white/5 hover:text-amberbrand border-b border-white/5">Tentang Kami</a>
                 <div class="pt-4 px-3">
                     <a href="#konsultasi" class="mobile-link block w-full text-center bg-amberbrand text-charcoal font-bold py-3.5 text-sm uppercase tracking-wider">
-                        Hubungi Kami
+                        Coba Simulasi
                     </a>
                 </div>
             </div>
@@ -163,7 +163,7 @@
             <div class="flex flex-wrap items-center justify-between gap-4 pb-8 mb-8 border-b border-white/15 text-xs uppercase tracking-[0.18em] text-gray-400">
                 <div class="flex items-center gap-2.5">
                     <span class="w-2.5 h-2.5 bg-amberbrand inline-block"></span>
-                    <span>Spesialis Struktur Baja & Fabrikasi Logam</span>
+                    <span>Demo Konsep Website</span>
                 </div>
                 <div class="hidden sm:block font-mono text-gray-400">
                     ESTIMASI TERUKUR • FABRIKASI PRESISI • PENGERJAAN CUSTOM
@@ -183,7 +183,7 @@
                     </p>
                     <div class="flex flex-col sm:flex-row gap-3.5">
                         <a href="#konsultasi" class="bg-amberbrand hover:bg-amberdark text-charcoal font-bold text-sm px-6 py-4 text-center transition-colors uppercase tracking-wider">
-                            Konsultasi Sekarang
+                            Coba Simulasi
                         </a>
                         <a href="#layanan" class="border border-white/25 hover:border-amberbrand hover:text-amberbrand text-white font-semibold text-sm px-6 py-4 text-center transition-colors uppercase tracking-wider">
                             Lihat Layanan
@@ -527,7 +527,7 @@
 
                         <!-- Tombol Kirim Hasil Kalkulator ke Form Konsultasi -->
                         <button type="button" id="apply-calc-btn" class="w-full bg-amberbrand hover:bg-amberdark text-charcoal font-bold text-sm py-3.5 px-5 uppercase tracking-wider transition-colors flex items-center justify-center gap-2">
-                            <span>Ajukan Penawaran Ukuran Ini</span>
+                            <span>Coba Simulasi Konsultasi</span>
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                         </button>
                     </form>
@@ -914,7 +914,7 @@
                         <span class="faq-icon font-mono text-xl text-amberdark transition-transform">+</span>
                     </button>
                     <div class="faq-content hidden px-6 pb-5 text-industrial text-sm sm:text-base leading-relaxed border-t border-charcoal/10 pt-4">
-                        Silakan isi formulir konsultasi di bagian bawah halaman ini dengan mencantumkan jenis pekerjaan, perkiraan ukuran, dan lokasi proyek. Klik tombol kirim untuk terhubung langsung ke WhatsApp admin kami guna mengatur jadwal konsultasi atau survei.
+                        Coba kalkulator dan lihat ringkasan konsultasi di bawah. Ini demo website: tidak ada pengiriman pesan, pemesanan, atau jadwal survei sungguhan.
                     </div>
                 </div>
             </div>
@@ -930,113 +930,44 @@
                 <div class="lg:col-span-5 flex flex-col justify-between">
                     <div>
                         <span class="inline-block bg-amberbrand text-charcoal font-mono text-xs font-bold uppercase tracking-widest px-3 py-1 mb-6">
-                            Mulai Proyek Anda
+                            Demo Konsep
                         </span>
                         <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white leading-tight mb-6">
-                            Rencanakan Konstruksi Anda Bersama Kami.
+                            Coba Alur Konsultasi.
                         </h2>
-                        <p class="text-gray-300 text-base leading-relaxed mb-8">
-                            Konsultasikan kebutuhan kanopi, pagar, railing, atau struktur baja bangunan Anda. Lengkapi data singkat di samping untuk menyusun pesan konsultasi otomatis melalui WhatsApp.
+                        <p id="demo-notice" class="text-gray-300 text-base leading-relaxed mb-8">
+                            Gunakan data contoh. Ringkasan hanya muncul di halaman ini dan tidak ada pesan yang dikirim. Estimasi bukan penawaran harga sungguhan.
                         </p>
-
-                        <!-- Direct WhatsApp Quick Button -->
-                        <div class="p-6 bg-graphite border border-white/15 mb-8">
-                            <span class="block text-xs uppercase tracking-widest text-gray-400 mb-2">Kontak Langsung WhatsApp</span>
-                            <p id="display-wa-number" class="font-mono text-lg font-bold text-white mb-4">
-                                +62 812-0000-0000
-                            </p>
-                            <a id="direct-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="w-full bg-amberbrand hover:bg-amberdark text-charcoal font-bold text-sm py-3.5 px-5 uppercase tracking-wider transition-colors inline-flex items-center justify-center gap-2.5">
-                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
-                                <span>Chat WhatsApp Sekarang</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="border-t border-white/15 pt-6 text-xs text-gray-400 space-y-1.5">
-                        <p>Jam Operasional: Senin – Sabtu, 08.00 – 17.00 WIB</p>
-                        <p id="display-address">Workshop: [Alamat Lengkap Workshop Perusahaan Anda]</p>
+                        <a href="#estimasi" class="inline-block border border-amberbrand text-amberbrand px-4 py-3 text-sm font-bold hover:bg-amberbrand hover:text-charcoal">Coba kalkulator estimasi</a>
                     </div>
                 </div>
 
-                <!-- Right Consultation Form -->
                 <div class="lg:col-span-7 bg-offwhite text-charcoal p-6 sm:p-10 border border-white/20">
                     <div class="border-b border-charcoal/15 pb-5 mb-6">
-                        <h3 class="font-display font-bold text-2xl text-charcoal">
-                            Formulir Konsultasi & Permintaan Penawaran
-                        </h3>
-                        <p class="text-sm text-industrial mt-1">
-                            Isi detail rencana pekerjaan Anda, lalu kirim langsung ke WhatsApp kami.
-                        </p>
+                        <h3 class="font-display font-bold text-2xl text-charcoal">Simulasi Konsultasi</h3>
+                        <p class="text-sm text-industrial mt-1">Pilih jenis pekerjaan atau gunakan hasil dari kalkulator di atas.</p>
                     </div>
-
-                    <form id="consultation-form" class="space-y-5">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                            <!-- Nama -->
-                            <div>
-                                <label for="form-name" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
-                                    Nama Lengkap <span class="text-red-600">*</span>
-                                </label>
-                                <input type="text" id="form-name" required placeholder="Contoh: Budi Santoso" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal">
-                            </div>
-
-                            <!-- Nomor WhatsApp -->
-                            <div>
-                                <label for="form-wa" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
-                                    Nomor WhatsApp <span class="text-red-600">*</span>
-                                </label>
-                                <input type="tel" id="form-wa" required placeholder="Contoh: 081234567890" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal">
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                            <!-- Jenis Pekerjaan -->
-                            <div>
-                                <label for="form-service" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
-                                    Jenis Pekerjaan <span class="text-red-600">*</span>
-                                </label>
-                                <select id="form-service" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm font-medium text-charcoal focus:outline-none focus:border-charcoal">
-                                    <option value="Kanopi Baja dan Galvalum">Kanopi Baja dan Galvalum</option>
-                                    <option value="Pagar dan Gerbang Besi">Pagar dan Gerbang Besi</option>
-                                    <option value="Railing Tangga dan Balkon">Railing Tangga dan Balkon</option>
-                                    <option value="Konstruksi Baja">Konstruksi Baja</option>
-                                    <option value="Fabrikasi Besi Custom">Fabrikasi Besi Custom</option>
-                                </select>
-                            </div>
-
-                            <!-- Perkiraan Ukuran -->
-                            <div>
-                                <label for="form-size" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
-                                    Perkiraan Ukuran
-                                </label>
-                                <input type="text" id="form-size" placeholder="Contoh: 6m x 4m (24 m²)" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal">
-                            </div>
-                        </div>
-
-                        <!-- Lokasi Proyek -->
+                    <fieldset id="consultation-form" class="space-y-5" aria-describedby="demo-notice">
+                        <legend class="sr-only">Detail proyek contoh</legend>
                         <div>
-                            <label for="form-location" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
-                                Lokasi / Area Pemasangan <span class="text-red-600">*</span>
-                            </label>
-                            <input type="text" id="form-location" required placeholder="Contoh: Kecamatan / Kota lokasi bangunan" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal">
+                            <label for="form-service" class="block text-xs font-bold uppercase tracking-wider mb-2">Jenis Pekerjaan</label>
+                            <select id="form-service" class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm font-medium text-charcoal">
+                                <option value="Kanopi Baja dan Galvalum">Kanopi Baja dan Galvalum</option>
+                                <option value="Pagar dan Gerbang Besi">Pagar dan Gerbang Besi</option>
+                                <option value="Railing Tangga dan Balkon">Railing Tangga dan Balkon</option>
+                                <option value="Konstruksi Baja">Konstruksi Baja</option>
+                                <option value="Fabrikasi Besi Custom">Fabrikasi Besi Custom</option>
+                            </select>
                         </div>
-
-                        <!-- Catatan Tambahan -->
-                        <div>
-                            <label for="form-notes" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">
-                                Catatan / Spesifikasi yang Diinginkan
-                            </label>
-                            <textarea id="form-notes" rows="3" placeholder="Tuliskan model yang diinginkan, pilihan material, atau rencana jadwal survei..." class="w-full bg-white border border-charcoal/25 px-4 py-3 text-sm text-charcoal focus:outline-none focus:border-charcoal"></textarea>
+                        <div class="bg-white border border-charcoal/15 p-4 grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+                            <div><div class="text-industrial">Ukuran contoh</div><output id="form-size" class="block font-bold mt-1">Belum diambil dari kalkulator</output></div>
+                            <div><div class="text-industrial">Estimasi contoh</div><output id="form-estimate" class="block font-bold mt-1">Belum dihitung</output></div>
                         </div>
-
-                        <!-- Feedback Message Box (Pengganti alert) -->
-                        <div id="form-feedback" class="hidden p-4 text-sm font-medium border"></div>
-
-                        <!-- Submit Button -->
-                        <button type="submit" class="w-full bg-charcoal hover:bg-amberbrand hover:text-charcoal text-white font-bold text-sm py-4 px-6 uppercase tracking-wider transition-colors flex items-center justify-center gap-3">
-                            <span>Kirim Konsultasi via WhatsApp</span>
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        <button id="preview-consultation" type="button" class="w-full bg-charcoal hover:bg-amberbrand hover:text-charcoal text-white font-bold text-sm py-4 px-6 uppercase tracking-wider transition-colors">
+                            Lihat Ringkasan Simulasi
                         </button>
-                    </form>
+                        <p id="form-feedback" role="status" aria-live="polite" class="hidden whitespace-pre-line break-words p-4 text-sm font-medium border border-charcoal/20 bg-white"></p>
+                    </fieldset>
                 </div>
 
             </div>
@@ -1061,10 +992,7 @@
                     <p class="text-sm text-gray-400 leading-relaxed max-w-md mb-6">
                         Usaha konstruksi baja dan fabrikasi besi yang melayani pembuatan kanopi, pagar minimalis, railing tangga dan balkon, serta pengerjaan struktur baja custom untuk hunian maupun bangunan komersial.
                     </p>
-                    <!-- Social Links Placeholder -->
-                    <div id="footer-socials" class="flex items-center gap-4 text-xs font-mono uppercase tracking-wider">
-                        <!-- Diisi otomatis dari CONFIG_BISNIS -->
-                    </div>
+                    <p class="text-xs uppercase tracking-wider text-amberbrand">Demo konsep website, bukan situs kontraktor aktif.</p>
                 </div>
 
                 <!-- Kolom 2: Ringkasan Layanan (3 cols) -->
@@ -1084,21 +1012,12 @@
                 <!-- Kolom 3: Navigasi & Kontak (4 cols) -->
                 <div class="lg:col-span-4">
                     <h4 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-5">
-                        Informasi Kontak
+                        Kontak Pembuat Website
                     </h4>
+                    <p class="text-sm mb-4">KIVO Digital · Konsultasi pembuatan website, bukan jasa konstruksi.</p>
                     <ul class="space-y-3 text-sm">
-                        <li class="flex items-start gap-3">
-                            <span class="text-amberbrand font-mono text-xs mt-1">WA:</span>
-                            <span id="footer-wa">+62 812-0000-0000</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-amberbrand font-mono text-xs mt-1">EM:</span>
-                            <span id="footer-email">kontak@karyabajanusantara.co.id</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <span class="text-amberbrand font-mono text-xs mt-1">AL:</span>
-                            <span id="footer-address">[Alamat Workshop & Kantor Operasional]</span>
-                        </li>
+                        <li><a href="https://wa.me/6285754831768" target="_blank" rel="noopener noreferrer" class="text-amberbrand hover:underline">WhatsApp +62 857-5483-1768</a></li>
+                        <li><a href="mailto:kivodigitall@gmail.com" class="text-amberbrand hover:underline break-all">kivodigitall@gmail.com</a></li>
                     </ul>
                     <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-4 text-xs uppercase tracking-wider">
                         <a href="#beranda" class="hover:text-white">Beranda</a>
@@ -1112,30 +1031,17 @@
 
             <!-- Copyright Bar -->
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
-                <p>&copy; <span id="current-year"></span> Karya Baja Nusantara. Hak Cipta Dilindungi.</p>
+                <p>&copy; <span id="current-year"></span> Karya Baja Nusantara · Demo konsep.</p>
                 <p>Konstruksi Baja & Fabrikasi Besi</p>
             </div>
         </div>
     </footer>
 
     <!-- =====================================================================
-         JAVASCRIPT: KONFIGURASI TERPUSAT, KALKULATOR, GALERI & WHATSAPP
+         JAVASCRIPT: KONFIGURASI TERPUSAT, KALKULATOR, GALERI & SIMULASI LOKAL
          ===================================================================== -->
     <script>
-        /**
-         * 1. KONFIGURASI DATA BISNIS (Mudah diubah di satu tempat)
-         */
-        const CONFIG_BISNIS = {
-            namaPerusahaan: "Karya Baja Nusantara",
-            nomorWhatsApp: "6281200000000", // Format internasional tanpa tanda + (contoh: 6281234567890)
-            tampilanWhatsApp: "+62 812-0000-0000",
-            email: "kontak@karyabajanusantara.co.id",
-            alamat: "[Alamat Workshop & Kantor — Silakan Sesuaikan]",
-            sosialMedia: [
-                { nama: "Instagram", url: "https://instagram.com" },
-                { nama: "Facebook", url: "https://facebook.com" }
-            ]
-        };
+        let demoEstimate = null;
 
         /**
          * 2. KONFIGURASI HARGA INDIKATIF (Angka simulasi yang mudah diedit)
@@ -1210,7 +1116,6 @@
 
         // Inisialisasi Konten Dinamis saat DOM Siap
         document.addEventListener('DOMContentLoaded', () => {
-            initBusinessInfo();
             initPriceTableAndCalculator();
             initMobileMenu();
             initGalleryFilter();
@@ -1218,29 +1123,6 @@
             initConsultationForm();
             document.getElementById('current-year').textContent = new Date().getFullYear();
         });
-
-        /**
-         * Menampilkan Informasi Kontak dari CONFIG_BISNIS
-         */
-        function initBusinessInfo() {
-            const waText = CONFIG_BISNIS.tampilanWhatsApp;
-            const waUrl = `https://wa.me/${CONFIG_BISNIS.nomorWhatsApp}?text=${encodeURIComponent("Halo Karya Baja Nusantara, saya ingin berkonsultasi mengenai kebutuhan konstruksi/fabrikasi besi.")}`;
-
-            document.getElementById('display-wa-number').textContent = waText;
-            document.getElementById('direct-wa-btn').href = waUrl;
-            document.getElementById('display-address').textContent = `Workshop: ${CONFIG_BISNIS.alamat}`;
-
-            document.getElementById('footer-wa').textContent = waText;
-            document.getElementById('footer-email').textContent = CONFIG_BISNIS.email;
-            document.getElementById('footer-address').textContent = CONFIG_BISNIS.alamat;
-
-            const socialContainer = document.getElementById('footer-socials');
-            socialContainer.innerHTML = CONFIG_BISNIS.sosialMedia.map(sosmed => `
-                <a href="${sosmed.url}" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-amberbrand border border-white/15 px-3 py-1.5 transition-colors">
-                    ${sosmed.nama}
-                </a>
-            `).join('');
-        }
 
         /**
          * Membangun Tabel Harga & Kalkulator Estimasi Interaktif
@@ -1327,49 +1209,53 @@
             lengthInput.addEventListener('input', calculateEstimate);
             widthInput.addEventListener('input', calculateEstimate);
 
-            // Tombol "Ajukan Penawaran Ukuran Ini" -> Mengisi form konsultasi otomatis
             document.getElementById('apply-calc-btn').addEventListener('click', () => {
-                const selectedService = CONFIG_HARGA[serviceSelect.value];
-                const selectedMaterial = selectedService.opsiMaterial[materialSelect.value];
-                const panjang = parseFloat(lengthInput.value) || 0;
-                const lebar = parseFloat(widthInput.value) || 0;
-                const totalText = document.getElementById('calc-total-output').textContent;
-                const areaText = document.getElementById('calc-area-output').textContent;
-
-                // Isi field pada form konsultasi
-                const formService = document.getElementById('form-service');
-                const formSize = document.getElementById('form-size');
-                const formNotes = document.getElementById('form-notes');
-
-                formService.value = selectedService.pekerjaan;
-                if (selectedService.unitType === 'linear') {
-                    formSize.value = `Panjang ${panjang}m (${areaText})`;
-                } else {
-                    formSize.value = `${panjang}m x ${lebar}m (${areaText})`;
+                const service = CONFIG_HARGA[serviceSelect.value];
+                const material = service.opsiMaterial[materialSelect.value];
+                const panjang = Number(lengthInput.value);
+                const lebar = Number(widthInput.value);
+                if (!Number.isFinite(panjang) || panjang <= 0 ||
+                    (service.unitType !== 'linear' && (!Number.isFinite(lebar) || lebar <= 0))) {
+                    (panjang <= 0 || !Number.isFinite(panjang) ? lengthInput : widthInput).focus();
+                    return;
                 }
-                formNotes.value = `Simulasi kalkulator: ${selectedMaterial.nama} — Perkiraan awal ${totalText}. Mohon informasi untuk jadwal survei.`;
-
-                // Scroll halus ke form konsultasi
-                document.getElementById('konsultasi').scrollIntoView({ behavior: 'smooth' });
-                document.getElementById('form-name').focus();
+                const area = document.getElementById('calc-area-output').textContent;
+                demoEstimate = {
+                    size: service.unitType === 'linear' ? `${panjang} m (${area})` : `${panjang} × ${lebar} m (${area})`,
+                    material: material.nama,
+                    total: document.getElementById('calc-total-output').textContent,
+                };
+                const formService = document.getElementById('form-service');
+                formService.value = service.pekerjaan;
+                updateDemoEstimate();
+                scrollToSimulation();
             });
 
             // Jalankan inisialisasi pertama
             updateMaterialOptions();
         }
 
-        /**
-         * Helper tombol konsultasi dari kartu layanan
-         */
+        function updateDemoEstimate() {
+            document.getElementById('form-size').textContent = demoEstimate?.size ?? 'Belum diambil dari kalkulator';
+            document.getElementById('form-estimate').textContent = demoEstimate?.total ?? 'Belum dihitung';
+            const feedback = document.getElementById('form-feedback');
+            feedback.classList.add('hidden');
+            feedback.textContent = '';
+        }
+
+        function scrollToSimulation() {
+            document.getElementById('form-service').focus({ preventScroll: true });
+            document.getElementById('konsultasi').scrollIntoView({
+                behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+            });
+        }
+
         function selectServiceAndScroll(serviceName) {
-            const formService = document.getElementById('form-service');
-            if (formService) {
-                formService.value = serviceName;
-            }
-            document.getElementById('konsultasi').scrollIntoView({ behavior: 'smooth' });
-            setTimeout(() => {
-                document.getElementById('form-name').focus();
-            }, 500);
+            const select = document.getElementById('form-service');
+            if (Array.from(select.options).some(option => option.value === serviceName)) select.value = serviceName;
+            demoEstimate = null;
+            updateDemoEstimate();
+            scrollToSimulation();
         }
 
         /**
@@ -1460,49 +1346,23 @@
             });
         }
 
-        /**
-         * Form Konsultasi & Penyusun Pesan WhatsApp Otomatis
-         */
         function initConsultationForm() {
-            const form = document.getElementById('consultation-form');
-            const feedbackBox = document.getElementById('form-feedback');
-
-            form.addEventListener('submit', (e) => {
-                e.preventDefault();
-
-                const nama = document.getElementById('form-name').value.trim();
-                const waUser = document.getElementById('form-wa').value.trim();
-                const pekerjaan = document.getElementById('form-service').value;
-                const ukuran = document.getElementById('form-size').value.trim() || "Belum diukur / Perlu survei";
-                const lokasi = document.getElementById('form-location').value.trim();
-                const catatan = document.getElementById('form-notes').value.trim() || "-";
-
-                if (!nama || !waUser || !lokasi) {
-                    feedbackBox.className = "p-4 text-sm font-medium border border-red-600 bg-red-50 text-red-800 block";
-                    feedbackBox.textContent = "Mohon lengkapi Nama Lengkap, Nomor WhatsApp, dan Lokasi Pemasangan.";
-                    return;
-                }
-
-                // Susun format pesan WhatsApp yang rapi dan profesional
-                const pesanWA = 
-`Halo *${CONFIG_BISNIS.namaPerusahaan}*, saya ingin berkonsultasi mengenai rencana pengerjaan konstruksi/fabrikasi besi:
-
-*Nama:* ${nama}
-*No. WhatsApp:* ${waUser}
-*Jenis Pekerjaan:* ${pekerjaan}
-*Perkiraan Ukuran:* ${ukuran}
-*Lokasi Pemasangan:* ${lokasi}
-*Catatan:* ${catatan}
-
-Mohon informasi lebih lanjut terkait estimasi dan jadwal survei. Terima kasih.`;
-
-                const whatsappURL = `https://wa.me/${CONFIG_BISNIS.nomorWhatsApp}?text=${encodeURIComponent(pesanWA)}`;
-
-                // Tampilkan pesan konfirmasi visual sebelum membuka WhatsApp
-                feedbackBox.className = "p-4 text-sm font-medium border border-emerald-700 bg-emerald-50 text-emerald-900 block";
-                feedbackBox.innerHTML = `Pesan konsultasi siap dikirim. Mengalihkan ke WhatsApp... Jika tidak terbuka otomatis, <a href="${whatsappURL}" target="_blank" rel="noopener noreferrer" class="underline font-bold">klik di sini</a>.`;
-
-                window.open(whatsappURL, '_blank', 'noopener,noreferrer');
+            const service = document.getElementById('form-service');
+            const feedback = document.getElementById('form-feedback');
+            service.addEventListener('change', () => {
+                demoEstimate = null;
+                updateDemoEstimate();
+            });
+            document.getElementById('preview-consultation').addEventListener('click', () => {
+                feedback.classList.remove('hidden');
+                feedback.textContent = [
+                    'Ringkasan proyek contoh',
+                    `Pekerjaan: ${service.value}`,
+                    ...(demoEstimate
+                        ? [`Ukuran: ${demoEstimate.size}`, `Material: ${demoEstimate.material}`, `Estimasi contoh: ${demoEstimate.total}`]
+                        : ['Belum ada ukuran atau estimasi. Gunakan kalkulator untuk menambahkannya.']),
+                    'Tidak ada pesan yang dikirim.',
+                ].join('\n');
             });
         }
     </script>
